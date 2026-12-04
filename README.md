@@ -6,7 +6,7 @@ Export your Foundry VTT character sheet to a fillable PDF — in **any language*
 
 ## Requirements
 
-- **Verified:** Foundry VTT 13.351 + dnd5e 5.3.3
+- **Verified:** Foundry VTT 14.371 + dnd5e 6.1.1, and Foundry VTT 13.351 + dnd5e 5.3.3
 - **Should also work:** Foundry v12+ with dnd5e v3.0+ (not personally verified)
 
 ## What it does
@@ -65,6 +65,10 @@ The module reads whatever is currently shown on your screen, so it picks up the 
 - Currently ships with English and Spanish sheet templates. Adding another language means providing your own fillable PDF for it.
 
 ## Changelog
+
+### v0.3.1
+
+- Verified on Foundry VTT 14.371 (the security release) with dnd5e 6.1.1. No code changes.
 
 ### v0.2.1
 
